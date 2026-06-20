@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="oklch(0.97 0.02 165)"/>
+  <rect x="60" y="160" width="280" height="140" rx="8" fill="oklch(0.55 0.1 30)"/>
+  <polygon points="160,60 240,60 280,160 120,160" fill="oklch(0.45 0.1 45)"/>
+  <rect x="60" y="80" width="280" height="80" fill="oklch(0.48 0.16 165)"/>
+  <text x="200" y="130" text-anchor="middle" font-size="16" fill="white" font-family="sans-serif">Residential Solar</text>
+</svg>

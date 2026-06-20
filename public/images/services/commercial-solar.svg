@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="oklch(0.97 0.01 200)"/>
+  <rect x="40" y="180" width="320" height="120" rx="4" fill="oklch(0.55 0.05 200)"/>
+  <rect x="40" y="100" width="320" height="80" rx="4" fill="oklch(0.55 0.05 200)"/>
+  <rect x="40" y="60" width="320" height="40" rx="2" fill="oklch(0.48 0.16 165)"/>
+  <text x="200" y="85" text-anchor="middle" font-size="14" fill="white" font-family="sans-serif">Commercial Solar</text>
+</svg>
