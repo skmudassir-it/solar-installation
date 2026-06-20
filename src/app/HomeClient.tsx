@@ -10,10 +10,10 @@ import { motion } from "framer-motion";
 import { TestimonialCarousel } from "@/components/TestimonialCarousel";
 
 const services = [
-  { icon: faHome, title: "Residential Solar", description: "Custom rooftop solar systems designed for your home's energy needs — cut your electric bill by up to 70%.", features: ["Free Assessment", "Custom Design", "25-Year Warranty"], image: "/images/services/residential-solar.svg" },
-  { icon: faBuilding, title: "Commercial Solar", description: "Scale your business with solar — reduce operating costs and meet sustainability goals with commercial-grade systems.", features: ["Energy Audit", "ROI Analysis", "Tax Incentives"], image: "/images/services/commercial-solar.svg" },
-  { icon: faBatteryFull, title: "Battery Storage", description: "Store excess solar energy with Tesla Powerwall and Enphase batteries — stay powered through outages.", features: ["Backup Power", "Time-of-Use Savings", "Smart Monitoring"], image: "/images/services/battery-storage.svg" },
-  { icon: faBolt, title: "Solar Maintenance", description: "Keep your system performing at peak efficiency with professional cleaning, inspection, and monitoring.", features: ["Annual Inspections", "Panel Cleaning", "Performance Reports"], image: "/images/services/solar-maintenance.svg" },
+  { icon: faHome, title: "Residential Solar", description: "Custom rooftop solar systems designed for your home's energy needs — cut your electric bill by up to 70%.", features: ["Free Assessment", "Custom Design", "25-Year Warranty"], image: "/images/services/residential-solar.jpg" },
+  { icon: faBuilding, title: "Commercial Solar", description: "Scale your business with solar — reduce operating costs and meet sustainability goals with commercial-grade systems.", features: ["Energy Audit", "ROI Analysis", "Tax Incentives"], image: "/images/services/commercial-solar.jpg" },
+  { icon: faBatteryFull, title: "Battery Storage", description: "Store excess solar energy with Tesla Powerwall and Enphase batteries — stay powered through outages.", features: ["Backup Power", "Time-of-Use Savings", "Smart Monitoring"], image: "/images/services/battery-storage.jpg" },
+  { icon: faBolt, title: "Solar Maintenance", description: "Keep your system performing at peak efficiency with professional cleaning, inspection, and monitoring.", features: ["Annual Inspections", "Panel Cleaning", "Performance Reports"], image: "/images/services/solar-maintenance.jpg" },
 ];
 
 const features = [
@@ -24,9 +24,9 @@ const features = [
 ];
 
 const projects = [
-  { title: "Riverside Community Solar Farm", location: "Austin, TX", specs: "2.4 MW · 7,200 Panels", image: "/images/projects/riverside-solar-farm.svg" },
-  { title: "GreenTech Office Park", location: "Denver, CO", specs: "480 kW · 1,200 Panels", image: "/images/projects/greentech-office.svg" },
-  { title: "Hilltop Estate Residence", location: "Boulder, CO", specs: "15 kW · 38 Panels + Battery", image: "/images/projects/hilltop-residence.svg" },
+  { title: "Riverside Community Solar Farm", location: "Austin, TX", specs: "2.4 MW · 7,200 Panels", image: "/images/projects/riverside-solar-farm.jpg" },
+  { title: "GreenTech Office Park", location: "Denver, CO", specs: "480 kW · 1,200 Panels", image: "/images/projects/greentech-office.jpg" },
+  { title: "Hilltop Estate Residence", location: "Boulder, CO", specs: "15 kW · 38 Panels + Battery", image: "/images/projects/hilltop-residence.jpg" },
 ];
 
 const testimonials = [

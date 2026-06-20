@@ -30,7 +30,7 @@ const services: Record<string, {
     ],
     benefits: ["Average 70% reduction in electric bills", "Increase home value by 4.1% on average", "25-year panel and inverter warranty", "$0-down financing available", "30% federal tax credit eligible"],
     pricing: "Starting at $12,500 (after tax credit) — typical 8-12 kW system",
-    image: "/images/services/residential-solar.svg",
+    image: "/images/services/residential-solar.jpg",
   },
   "commercial-solar": {
     title: "Commercial Solar",
@@ -45,7 +45,7 @@ const services: Record<string, {
     ],
     benefits: ["ROI typically in 3-5 years", "Accelerated depreciation (MACRS)", "30% federal ITC + state incentives", "Hedge against rising utility rates", "Meet ESG and sustainability targets"],
     pricing: "Custom pricing — contact us for a free commercial assessment",
-    image: "/images/services/commercial-solar.svg",
+    image: "/images/services/commercial-solar.jpg",
   },
   "battery-storage": {
     title: "Battery Storage",
@@ -60,7 +60,7 @@ const services: Record<string, {
     ],
     benefits: ["Power during grid outages", "Maximize solar self-consumption", "Reduce peak demand charges", "Qualifies for 30% federal tax credit", "Integrates with existing solar systems"],
     pricing: "Starting at $9,500 (after tax credit) per Powerwall 3 unit",
-    image: "/images/services/battery-storage.svg",
+    image: "/images/services/battery-storage.jpg",
   },
   "solar-maintenance": {
     title: "Solar Maintenance",
@@ -75,7 +75,7 @@ const services: Record<string, {
     ],
     benefits: ["Restore 5-25% lost production", "Extend system lifespan", "Maintain warranty compliance", "Early detection of equipment issues", "Peace of mind"],
     pricing: "Plans starting at $199/year — includes annual cleaning and inspection",
-    image: "/images/services/solar-maintenance.svg",
+    image: "/images/services/solar-maintenance.jpg",
   },
 };
 
